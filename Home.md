@@ -1,6 +1,5 @@
 Welcome to the credit-card-flow wiki!
 
-![](https://imgur.com/win6RBT)
-![](https://imgur.com/IFMDyGR)
-![](https://imgur.com/1NJsgGr)
-
+![](https://i.imgur.com/win6RBT.jpg)
+![](https://i.imgur.com/IFMDyGR.jpg)
+![](https://i.imgur.com/1NJsgGr.jpg)
